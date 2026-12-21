@@ -1,0 +1,9 @@
+/target
+.council/
+.planning/
+PRD.md
+progress.txt
+.clinerules
+.coderabbit.yaml
+*.swp
+.DS_Store
